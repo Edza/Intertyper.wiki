@@ -1,6 +1,4 @@
-What do these below do?
-
-Are we using these?
+There are numerous JS libraries. What do these below do? Are we using these?
 
 -  vue-test-utils - shallowMount, wrapper and typescript support, binds everything together ([useful commands](https://vue-test-utils.vuejs.org/api/wrapper/#findall-selector))
 - Mocha - runner and results display
