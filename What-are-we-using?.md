@@ -10,6 +10,7 @@ Not using (alternative way to set up tests)
 - Jest - runner/other stuff
 - Jasmine - runner/other stuff
 
+# Guide for JS testing (not in this project):
 [Test tool type reference](https://medium.com/welldone-software/an-overview-of-javascript-testing-in-2018-f68950900bc3)
 * Provide a testing structure (Mocha, Jasmine, Jest, Cucumber)
 * Provide assertions functions (Chai, Jasmine, Jest, Unexpected)
