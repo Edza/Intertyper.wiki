@@ -3,11 +3,12 @@ What do these below do?
 Are we using these?
 
 -  vue-test-utils - shallowMount, wrapper and typescript support, binds everything together ([useful commands](https://vue-test-utils.vuejs.org/api/wrapper/#findall-selector))
-- Mocha - runner and looks at results
+- Mocha - runner and results display
 - Chai - assertion library
-- Jasmine - probably not using
 
-Needs elaboration.
+Not using (alternative way to set up tests)
+- Jest - runner/other stuff
+- Jasmine - runner/other stuff
 
 [Test tool type reference](https://medium.com/welldone-software/an-overview-of-javascript-testing-in-2018-f68950900bc3)
 * Provide a testing structure (Mocha, Jasmine, Jest, Cucumber)
