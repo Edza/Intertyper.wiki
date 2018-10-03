@@ -2,10 +2,10 @@ What do these below do?
 
 Are we using these?
 
-- Jest - caller
+-  vue-test-utils - shallowMount, wrapper and typescript support, binds everything together ([useful commands](https://vue-test-utils.vuejs.org/api/wrapper/#findall-selector))
+- Mocha - runner and looks at results
 - Chai - assertion library
-- Mocha - not using it probably
-- Jasmine - runner
+- Jasmine - probably not using
 
 Needs elaboration.
 
